@@ -78,13 +78,14 @@ One afternoon. Use the one form above on each.
 State on 28.11.2026:
 
 - **Gelbe Seiten:** an entry exists (https://www.gelbeseiten.de/gsbiz/1f68875c-adb7-46d4-88c5-b21a46a8f7d2). Name, address and phone are right. Still wrong: the website is `http://www.sifk.eu` (should be `https://www.sifk.de`), and the only category is "Ingenieurbüros" (add "Energieberatung"). Changes need the firm's owner claim ("Sind Sie Inhaber dieser Firma?").
-- **Das Örtliche:** no entry. The free basic entry (Grundeintrag) form is filled in up to step 4 of 4. It needs a contact person (name, phone, e-mail; not published) and a click on the confirmation link sent to that e-mail. The publisher is G. Braun Telefonbuchverlage. Untick the marketing consent.
-- Bing Places (it can import the Google profile once that is live)
-- Apple Business
-- 11880
-- Cylex
-- Wer liefert was
-- Stadt Schriesheim business directory: https://www.schriesheim.de/branchenverzeichnis
+- **Das Örtliche:** free basic entry submitted and confirmed on 27.11.2026 (order 1585285, G. Braun Telefonbuchverlage). The publisher checks it within 3 working days.
+  - Industry: Energieberatung. No opening hours, because they're still an owner fact.
+  - The contact person for questions is the web agency (not published), with the SIFK office phone. No login account was created. Marketing consent was not given.
+- **11880:** not done. The site shows a "verify you are human" check, which has to be passed by a person.
+- **Cylex:** no entry. Sign-up only works from a German IP address, so do it from Germany.
+- **Wer liefert was:** not done. Same human check as 11880.
+- **Stadt Schriesheim business directory** (https://www.schriesheim.de/branchenverzeichnis): no sign-up form. Business development is vacant until 2028, and requests go to zentrale@schriesheim.de. The web agency has drafted a request, not sent.
+- **Bing Places and Apple Business:** wait for the Google Business Profile. Bing Places can import it, and both otherwise verify by phone call or postcard to the office.
 
 ## 4. LinkedIn company page
 
