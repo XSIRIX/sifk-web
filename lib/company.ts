@@ -49,5 +49,7 @@ export const company: CompanyFacts = {
   register: "HRB 750493",
   url: "https://www.sifk.de",
   // A plain search link: no embedded map, so no consent is needed.
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=SIFK+GmbH%2C+Carl-Benz-Stra%C3%9Fe+4%2C+69198+Schriesheim"
+  // Address only, no company name: without a Google Business Profile, a search with
+  // "SIFK GmbH" opens another firm in the building. Switch to googleProfileUrl once it exists.
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=Carl-Benz-Stra%C3%9Fe+4%2C+69198+Schriesheim"
 };
