@@ -75,10 +75,12 @@ https://www.sifk.de
 
 One afternoon. Use the one form above on each.
 
+State on 28.11.2026:
+
+- **Gelbe Seiten:** an entry exists (https://www.gelbeseiten.de/gsbiz/1f68875c-adb7-46d4-88c5-b21a46a8f7d2). Name, address and phone are right. Still wrong: the website is `http://www.sifk.eu` (should be `https://www.sifk.de`), and the only category is "Ingenieurbüros" (add "Energieberatung"). Changes need the firm's owner claim ("Sind Sie Inhaber dieser Firma?").
+- **Das Örtliche:** no entry. The free basic entry (Grundeintrag) form is filled in up to step 4 of 4. It needs a contact person (name, phone, e-mail; not published) and a click on the confirmation link sent to that e-mail. The publisher is G. Braun Telefonbuchverlage. Untick the marketing consent.
 - Bing Places (it can import the Google profile once that is live)
 - Apple Business
-- Gelbe Seiten
-- Das Örtliche
 - 11880
 - Cylex
 - Wer liefert was
@@ -98,9 +100,15 @@ Create one named `SIFK GmbH`, with the same address, phone and website. Decide w
 
 ## 6. Domains
 
-sifk.de and sifk.eu forward to https://www.sifk.de with a temporary redirect today. In Vercel, under the project's Domains, set both to redirect permanently to `www.sifk.de`.
+**Done 28.11.2026.** sifk.de, sifk.eu and www.sifk.eu now forward to https://www.sifk.de with a permanent redirect (308). The page path is kept: sifk.de/kontakt lands on www.sifk.de/kontakt.
 
 ## 7. Search Console and Bing Webmaster Tools
+
+**State on 28.11.2026:** steps 1, 3, 4 (energy page) and 5 are done.
+- Search Console runs under the Supasana account as a Domain property (sc-domain:sifk.de), verified on 18.11.2026 by a DNS TXT record at Strato.
+- Indexing was requested on 27.11.2026 for the five pages below and the home page, and the sitemap was resubmitted.
+- The live test of the energy page showed the heading and text.
+- Bing already had sifk.de with the sitemap; the sitemap was resubmitted on 27.11.2026.
 
 1. Google Search Console: confirm you can open the property for https://www.sifk.de. If not, verify it.
 2. Export the "Performance" report for the last three months as a baseline. Keep the file.
